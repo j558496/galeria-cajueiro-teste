@@ -2,7 +2,7 @@
   "versaoEsquema": 1,
   "atualizacaoSegundos": 1,
   "listaGratisMaxProdutos": 5,
-  "gasUrl": "",
+  "gasUrl": "https://script.google.com/macros/s/AKfycbzHO8nCLwc4EMiEvRs7zi9JdTBC2fFHk68fzrzqMzm5y83mzj0aRCFufDflgxOncmwrhw/exec",
   "periodos": [
     {
       "meses": 1,
