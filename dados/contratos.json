@@ -1,4 +1,8 @@
 {
   "versaoEsquema": 1,
-  "contratos": {}
+  "contratos": {
+    "mm-artesanato": {
+      "catalogo": "2027-01-04"
+    }
+  }
 }
