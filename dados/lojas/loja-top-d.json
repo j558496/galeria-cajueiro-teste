@@ -10,6 +10,7 @@
   "tags": [
     "loja top"
   ],
+  "capa": "https://res.cloudinary.com/db4i3tch0/image/upload/v1796697980/loja-top-d/loja-top-d-capa.jpg",
   "endereco": {
     "texto": "Rua dos encantos, Pirangi do Norte, Parnamirim - RN",
     "referencia": "Ponto de ref bem pertinho de você"
@@ -36,5 +37,5 @@
   ],
   "fotos": [],
   "recursos": {},
-  "atualizadoEm": "2026-12-07T23:08:23-03:00"
+  "atualizadoEm": "2026-12-07T23:46:20-03:00"
 }
