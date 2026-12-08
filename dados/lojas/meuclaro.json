@@ -1,0 +1,40 @@
+{
+  "versaoEsquema": 1,
+  "id": "103",
+  "slug": "meuclaro",
+  "nome": "MeuClaro",
+  "categoria": "Roupas e acessórios",
+  "slogan": "roupas aqui e acessorios ali",
+  "descricao": "Loja muito boa",
+  "icone": "bolsa",
+  "tags": [
+    "loja boa"
+  ],
+  "capa": "https://res.cloudinary.com/db4i3tch0/image/upload/v1796751484/meuclaro/capa.jpg",
+  "endereco": {
+    "texto": "rua ainda não descoberta, Pirangi do Norte, Parnamirim - RN",
+    "referencia": "Ao lado da sombra"
+  },
+  "contato": {
+    "whatsapp": "5584987775566"
+  },
+  "redes": {},
+  "horario": {
+    "seg": "08:00-17:00",
+    "ter": "08:00-17:00",
+    "qua": "08:00-17:00",
+    "qui": "08:00-17:00",
+    "sex": "08:00-17:00",
+    "sab": "08:00-17:00",
+    "dom": "08:00-17:00"
+  },
+  "servicos": [],
+  "produtos": [
+    {
+      "nome": "Cadeira pra sentar"
+    }
+  ],
+  "fotos": [],
+  "recursos": {},
+  "atualizadoEm": "2026-12-08T14:38:05-03:00"
+}
