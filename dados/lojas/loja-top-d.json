@@ -1,0 +1,40 @@
+{
+  "versaoEsquema": 1,
+  "id": "102",
+  "slug": "loja-top-d",
+  "nome": "Loja Top D",
+  "categoria": "Serviços",
+  "slogan": "slogan loja top d",
+  "descricao": "Essa é a melhor loja top d que você vai ver hoje",
+  "icone": "loja",
+  "tags": [
+    "loja top"
+  ],
+  "endereco": {
+    "texto": "Rua dos encantos, Pirangi do Norte, Parnamirim - RN",
+    "referencia": "Ponto de ref bem pertinho de você"
+  },
+  "contato": {
+    "whatsapp": "5584912345678"
+  },
+  "redes": {},
+  "horario": {
+    "seg": "08:00-17:00",
+    "ter": "08:00-17:00",
+    "qua": "08:00-17:00",
+    "qui": "08:00-17:00",
+    "sex": "08:00-17:00",
+    "sab": "08:00-17:00",
+    "dom": "08:00-17:00"
+  },
+  "servicos": [],
+  "produtos": [
+    {
+      "nome": "Bolsa de Pelo",
+      "preco": 85
+    }
+  ],
+  "fotos": [],
+  "recursos": {},
+  "atualizadoEm": "2026-12-07T23:08:23-03:00"
+}
