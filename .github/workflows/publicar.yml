@@ -1,0 +1,59 @@
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dados/**'
+      - 'loja.html'
+      - 'index.html'
+      - 'privacidade.html'
+      - 'termos.html'
+      - 'manifest.webmanifest'
+      - 'css/**'
+      - 'js/**'
+      - 'img/**'
+      - 'gerar-paginas.js'
+  workflow_dispatch:
+
+concurrency:
+  group: publicar-site
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validar dados
+        run: node scripts/validar-dados.js
+      - name: Gerar páginas e sw-lista.js
+        run: node gerar-paginas.js
+      - name: Commit dos arquivos gerados
+        id: commit
+        run: |
+          git config user.name  "galeria-bot"
+          git config user.email "galeria-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "mudou=nao" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Gera páginas e sw-lista (automático)"
+            git push
+            echo "mudou=sim" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Pedir build do GitHub Pages
+        if: steps.commit.outputs.mudou == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages não respondeu; ignorando."
