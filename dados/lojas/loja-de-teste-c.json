@@ -10,6 +10,7 @@
   "tags": [
     "melho loja c"
   ],
+  "capa": "https://res.cloudinary.com/db4i3tch0/image/upload/v1796697978/loja-de-teste-c/loja-de-teste-c-capa.jpg",
   "endereco": {
     "texto": "Rua que gosto de passar, Pirangi do Norte, Parnamirim - RN",
     "referencia": "Ao Lado da Alegria"
@@ -36,5 +37,5 @@
   ],
   "fotos": [],
   "recursos": {},
-  "atualizadoEm": "2026-12-07T23:16:58-03:00"
+  "atualizadoEm": "2026-12-07T23:46:18-03:00"
 }
