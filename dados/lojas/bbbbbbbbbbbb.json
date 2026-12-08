@@ -2,7 +2,7 @@
   "versaoEsquema": 1,
   "id": "100",
   "slug": "bbbbbbbbbbbb",
-  "nome": "BBBBBBBBBBBB",
+  "nome": "BBBBBCCCCCC",
   "categoria": "Artesanato",
   "slogan": "AAAAAAA",
   "descricao": "AAAAAAA",
@@ -10,6 +10,7 @@
   "tags": [
     "AAAAAAA"
   ],
+  "capa": "https://res.cloudinary.com/db4i3tch0/image/upload/v1796697976/bbbbbbbbbbbb/bbbbbbbbbbbb-capa.jpg",
   "endereco": {
     "texto": "AAAAAAA, Pirangi do Norte, Parnamirim - RN",
     "referencia": "AAAAAAA",
@@ -40,5 +41,5 @@
   ],
   "fotos": [],
   "recursos": {},
-  "atualizadoEm": "2026-12-06T11:16:00-03:00"
+  "atualizadoEm": "2026-12-08T14:38:03-03:00"
 }
