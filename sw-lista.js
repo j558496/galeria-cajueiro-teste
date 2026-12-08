@@ -1,5 +1,5 @@
 /* GERADO por gerar-paginas.js, não edite */
-self.VERSAO = "fd1cac75c3";
+self.VERSAO = "1bd449bc6d";
 self.PRECACHE = [
   "./",
   "index.html",
@@ -34,8 +34,10 @@ self.PRECACHE = [
   "dados/lojas/mm-artesanato.json",
   "dados/lojas/doces-do-cajueiro.json",
   "dados/lojas/cantinho-da-renda.json",
+  "dados/lojas/bbbbbbbbbbbb.json",
   "mm-artesanato/",
   "doces-do-cajueiro/",
   "cantinho-da-renda/",
+  "bbbbbbbbbbbb/",
   "https://cdn.tailwindcss.com"
 ];
